@@ -80,65 +80,65 @@ We acknowledge the contributions of top researchers. Below are those who have ea
 | Profile | Hacker |
 |---------|--------|
 | <img src="/assets/avatars/default-14ffa99f59cd01423c64904352cc130ffcb6a802eadfd11777a54485749e60f2.png" width="50" height="50" style="border-radius:50%"/> | [satesferix0x](https://hackerone.com/satesferix0x) |
-| <img src="https://profile-photos.hackerone-user-content.com/variants/0yw1xj78lucmk0oz7ds32mn1po9r/07cd666fba81a5fa22acb6ca51c9388fb3fc6282d31bb7100e43ac54f865f93e" width="50" height="50" style="border-radius:50%"/> | [godiego](https://hackerone.com/godiego) |
-| <img src="https://profile-photos.hackerone-user-content.com/variants/5w30ig5hltda1z5k5x6ekb0vbr9w/07cd666fba81a5fa22acb6ca51c9388fb3fc6282d31bb7100e43ac54f865f93e" width="50" height="50" style="border-radius:50%"/> | [iieitaimuss](https://hackerone.com/iieitaimuss) |
+| <img src="https://profile-photos.hackerone-user-content.com/variants/0yw1xj78lucmk0oz7ds32mn1po9r/0310d38ec7d2e5369a68b98d485ef968a8332e5fbe896c6e25a8bb74657aa775" width="50" height="50" style="border-radius:50%"/> | [godiego](https://hackerone.com/godiego) |
+| <img src="https://profile-photos.hackerone-user-content.com/variants/5w30ig5hltda1z5k5x6ekb0vbr9w/0310d38ec7d2e5369a68b98d485ef968a8332e5fbe896c6e25a8bb74657aa775" width="50" height="50" style="border-radius:50%"/> | [iieitaimuss](https://hackerone.com/iieitaimuss) |
 
 ### September 2026
 
 | Profile | Hacker |
 |---------|--------|
-| <img src="https://profile-photos.hackerone-user-content.com/variants/bis17jzpi477p9srza6jw2t6lvvm/07cd666fba81a5fa22acb6ca51c9388fb3fc6282d31bb7100e43ac54f865f93e" width="50" height="50" style="border-radius:50%"/> | [mysanismine](https://hackerone.com/mysanismine) |
+| <img src="https://profile-photos.hackerone-user-content.com/variants/bis17jzpi477p9srza6jw2t6lvvm/0310d38ec7d2e5369a68b98d485ef968a8332e5fbe896c6e25a8bb74657aa775" width="50" height="50" style="border-radius:50%"/> | [mysanismine](https://hackerone.com/mysanismine) |
 | <img src="/assets/avatars/default-14ffa99f59cd01423c64904352cc130ffcb6a802eadfd11777a54485749e60f2.png" width="50" height="50" style="border-radius:50%"/> | [secure0](https://hackerone.com/secure0) |
-| <img src="https://profile-photos.hackerone-user-content.com/variants/28pc36j0zqx2zyc6y0xey8ryai3e/bcd838120b083f3e4634394be4e842b070658eb8ca2ee90ff88b1e7555d99fdf" width="50" height="50" style="border-radius:50%"/> | [hipotermia](https://hackerone.com/hipotermia) |
-| <img src="https://profile-photos.hackerone-user-content.com/variants/yee6cyY5FtBs37YGSaoF5nc7/07cd666fba81a5fa22acb6ca51c9388fb3fc6282d31bb7100e43ac54f865f93e" width="50" height="50" style="border-radius:50%"/> | [twelvesix](https://hackerone.com/twelvesix) |
+| <img src="https://profile-photos.hackerone-user-content.com/variants/28pc36j0zqx2zyc6y0xey8ryai3e/324c26e3e97dbf1b7fba89a867e5c1f98baf7f31597ec50d1667c465821fad8c" width="50" height="50" style="border-radius:50%"/> | [hipotermia](https://hackerone.com/hipotermia) |
+| <img src="https://profile-photos.hackerone-user-content.com/variants/yee6cyY5FtBs37YGSaoF5nc7/0310d38ec7d2e5369a68b98d485ef968a8332e5fbe896c6e25a8bb74657aa775" width="50" height="50" style="border-radius:50%"/> | [twelvesix](https://hackerone.com/twelvesix) |
 
 ### July 2026
 
 | Profile | Hacker |
 |---------|--------|
 | <img src="/assets/avatars/default-14ffa99f59cd01423c64904352cc130ffcb6a802eadfd11777a54485749e60f2.png" width="50" height="50" style="border-radius:50%"/> | [pipounet](https://hackerone.com/pipounet) |
-| <img src="https://profile-photos.hackerone-user-content.com/variants/x0pgk7d8upnfs9ovw8vzushae9az/2115537ecc06666dae3f3c47b8810d596dc1f01bc798a7de7f66d30a33f0d354" width="50" height="50" style="border-radius:50%"/> | [ath75](https://hackerone.com/ath75) |
+| <img src="https://hackerone.com/rails/active_storage/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6MTI4NjQ1NjUsInB1ciI6ImJsb2JfaWQifX0=--43f2855295711d81f83b8979d507d702d4b0a566/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJqcGVnIiwiZ3Jhdml0eSI6IkNlbnRlciIsInJlc2l6ZSI6IjYyeDYyXiIsImNyb3AiOiI2Mng2MiswKzAifSwicHVyIjoidmFyaWF0aW9uIn19--15de29492b711789471ef11703c068b3ed1d256e/signal-2026-04-15-002506_002.jpeg" width="50" height="50" style="border-radius:50%"/> | [ath75](https://hackerone.com/ath75) |
 
 ### June 2026
 
 | Profile | Hacker |
 |---------|--------|
-| <img src="https://profile-photos.hackerone-user-content.com/variants/i2qiv14qfsnxgu49qcqw4f7pja7i/bcd838120b083f3e4634394be4e842b070658eb8ca2ee90ff88b1e7555d99fdf" width="50" height="50" style="border-radius:50%"/> | [0xd0m7](https://hackerone.com/0xd0m7) |
+| <img src="https://profile-photos.hackerone-user-content.com/variants/i2qiv14qfsnxgu49qcqw4f7pja7i/324c26e3e97dbf1b7fba89a867e5c1f98baf7f31597ec50d1667c465821fad8c" width="50" height="50" style="border-radius:50%"/> | [0xd0m7](https://hackerone.com/0xd0m7) |
 
 ### May 2026
 
 | Profile | Hacker |
 |---------|--------|
-| <img src="https://profile-photos.hackerone-user-content.com/variants/ywekexrppnheog8xbb478e24il6e/07cd666fba81a5fa22acb6ca51c9388fb3fc6282d31bb7100e43ac54f865f93e" width="50" height="50" style="border-radius:50%"/> | [curiositysec](https://hackerone.com/curiositysec) |
+| <img src="https://profile-photos.hackerone-user-content.com/variants/ywekexrppnheog8xbb478e24il6e/0310d38ec7d2e5369a68b98d485ef968a8332e5fbe896c6e25a8bb74657aa775" width="50" height="50" style="border-radius:50%"/> | [curiositysec](https://hackerone.com/curiositysec) |
 
 ### February 2026
 
 | Profile | Hacker |
 |---------|--------|
-| <img src="https://profile-photos.hackerone-user-content.com/variants/XrUiKaaoYW7g2Qv65fu44t1L/07cd666fba81a5fa22acb6ca51c9388fb3fc6282d31bb7100e43ac54f865f93e" width="50" height="50" style="border-radius:50%"/> | [mikemyers](https://hackerone.com/mikemyers) |
-| <img src="https://profile-photos.hackerone-user-content.com/variants/k52p2yhganjk6taf3od2cvjbj2oq/07cd666fba81a5fa22acb6ca51c9388fb3fc6282d31bb7100e43ac54f865f93e" width="50" height="50" style="border-radius:50%"/> | [securityreapers](https://hackerone.com/securityreapers) |
+| <img src="https://profile-photos.hackerone-user-content.com/variants/XrUiKaaoYW7g2Qv65fu44t1L/0310d38ec7d2e5369a68b98d485ef968a8332e5fbe896c6e25a8bb74657aa775" width="50" height="50" style="border-radius:50%"/> | [mikemyers](https://hackerone.com/mikemyers) |
+| <img src="https://profile-photos.hackerone-user-content.com/variants/k52p2yhganjk6taf3od2cvjbj2oq/0310d38ec7d2e5369a68b98d485ef968a8332e5fbe896c6e25a8bb74657aa775" width="50" height="50" style="border-radius:50%"/> | [securityreapers](https://hackerone.com/securityreapers) |
 | <img src="/assets/avatars/default-14ffa99f59cd01423c64904352cc130ffcb6a802eadfd11777a54485749e60f2.png" width="50" height="50" style="border-radius:50%"/> | [b0om](https://hackerone.com/b0om) |
 
 ### January 2026
 
 | Profile | Hacker |
 |---------|--------|
-| <img src="https://hackerone-us-west-2-production-attachments.s3.us-west-2.amazonaws.com/variants/o4gtutspuh9rvhrd0hgbgb2cirmm/2115537ecc06666dae3f3c47b8810d596dc1f01bc798a7de7f66d30a33f0d354?response-content-disposition=inline%3B%20filename%3D%22Dwll89_P_400x400.jpeg%22%3B%20filename%2A%3DUTF-8%27%27Dwll89_P_400x400.jpeg&response-content-type=image%2Fjpeg&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=ASIAQGK6FURQWFPQUGPO%2F20261201%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20261201T122635Z&X-Amz-Expires=3600&X-Amz-Security-Token=IQoJb3JpZ2luX2VjEGwaCXVzLXdlc3QtMiJHMEUCICOiN39c6WRyRKbkZSR5z6ocVgRjK%2BrOgQBe3ij6LNX%2BAiEA6jU6CpR3ysofXuaTyFbvJ0lUzMJ3tT8CL5YT7w7d6JEqsQUINRADGgwwMTM2MTkyNzQ4NDkiDKlCXkUOls4LYc9DyiqOBX1OyOjdYLYtd1lHeSo8t8K0ApLn%2FA5WKEwW2gM5Zhec%2B9zjMrB%2BY8rvgBZ9eqinbrZaFJBy2bIvkBFwVaBjbcU6Gm%2BUW8N5avcVhp%2BA6c6%2FS9SmLHfBf1pImYM7X3u1o4%2Bz5HfDZlVeKHG7BBUZCjnG%2B61BAOgbUjehdwD0P6Xo198G6f0Lgqhqmj3uHhKEyev7tVxv65iYJX40SFO3AUYQKORk%2B0nMAwNGmZhu3A3%2FoEOQTnE677zBcM62nDDCRG4KutL33%2F1hs5pvz7IgWn5wLakOs3u6QEaXN8xz0fITRPdwBIMoDp6DhRkZsk0ss8VyveIJPmGxxHjZT2HsT5cOQmNXngiriHEKv9Sb1MWRDoc23nhGsuGIAmuaX0cxxmgKX%2BPo%2FODBB3rds0v9WPpkglIB1r6%2B8k22o7LzchILcB70h%2BzsChz7ivpptQL1twM6G5A9mclPiGBByuKGM4gUTGeBuW9RDDu5nQXx5%2B6IcsuN1hNSAjuQkivrYWDokKe%2F%2BxZm%2F7yKggcDu1pmIdvyRzQOsa3n9KMv%2F%2B3VyAgqoxUzI5wjM3h5MJOCGQDXwjtgvG4Og4FVs1SSm4Z080npk0PGw8cYeZLojTN1oqqJ6bgvb1koUuNXO%2BbHddUgoio76ShKSpIeeRtv1C3E397P%2BEElMtJ%2BS%2BVoUGrIbEAfT3P5f0FBZvUSwUPrxtqsEMVO5u91leuabRhpXanjmYEv8o%2BJ36gAyXguRxYPpu%2B0kMp02q7YOoNVrKNFsvolVv5AlugFYcX0zsibjMECgdl3Z8TAtwMQJlxFOSi6xMrXyZiz1%2BskG7H5%2FtUibHwQCaGfzWUVN7VJSN4g%2BnK%2FhHTetuOYDo9bHNQ9sZzW%2FTDP5LrYBjqxAWdIVNAI0%2FKZzkGmJTOuKNx0sygGGqURsRswPiyUwLmnPK4tdA0J0H%2BJl%2FyZP4%2F4JFBkPDBEYjZW1WCSzc1VltIDuEXh3fSaftSi%2BtQcWLQxclb3SadkEr8f3W%2BC7suvieiXF5uRIBDvvEmu0tjVeTfaD1LGI%2BGvKGGg2%2BXvqZ8muuPjI8s0vkMZ52epM%2BeWawNqzImU8n9tRpGrzBro8xTO70OjWlcaNZetqzW32LT3DA%3D%3D&X-Amz-SignedHeaders=host&X-Amz-Signature=d8fd3517c6fdec1609fb0d4a76a6b7bae0f12292a62032d2058fa35d27cd36b6" width="50" height="50" style="border-radius:50%"/> | [xsam](https://hackerone.com/xsam) |
+| <img src="https://hackerone-us-west-2-production-attachments.s3.us-west-2.amazonaws.com/variants/o4gtutspuh9rvhrd0hgbgb2cirmm/ef1e34f95f0c3fdc3fe18e34922cd12b7f8734e968715fcccbd618ace3db6320?response-content-disposition=inline%3B%20filename%3D%22Dwll89_P_400x400.jpeg%22%3B%20filename%2A%3DUTF-8%27%27Dwll89_P_400x400.jpeg&response-content-type=image%2Fjpeg&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=ASIAQGK6FURQQZK6B4IE%2F20261202%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20261202T184014Z&X-Amz-Expires=3600&X-Amz-Security-Token=IQoJb3JpZ2luX2VjEIj%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FwEaCXVzLXdlc3QtMiJGMEQCIFojCXuO5qZvjJEgzeo7cL9l9w2ycRlMX%2Bh6CKzJz5utAiBVEalN3xmlPZS%2FB6fuiLM%2FhU%2Fsqbx%2BaovjdKzhUUos3iqyBQhQEAMaDDAxMzYxOTI3NDg0OSIMni8%2BHpHHrlmd4vsoKo8FV%2BaDz%2B94bjB9d%2BSpph%2BqwyuGl64lL5q%2FhY93lBjKZQOM5Yw0LPhPOaZGxK5lscZ2x4aaKMiB3O1VTB7yojLG%2FnNoFlFoEhl5Yq8RB6RM%2FOjrwXrWnmkPvxJLHFMsO%2BPxHN25vbCuQk1%2BAzICcxdZUtourk1imlDHIlSFWfl9fyt0DUS9DLBoT%2BHlABFMGZoXi5Jn1p1ljsKwpLOvLvcKe2TIDGdMP0dGclKzy4DxrNqA7slIu5MdkalLoC9oAo6jRLTT7us%2FH1gbu6lYEaYWObxIKk5m%2B37%2Be1FNynZBCs6JUcU5jauvZtBcp7vCaP2BouB4CkAaywf%2BgPZUSgyrj3VlBN03tuJkbEZwsfOB8CgSrGcT6LjiKN7DpUX%2FTCfjjhR37JIYJH18GaK3jQU021zIxJfz12eLro2iHLeQ8s2jpZGGDraIXl1xx%2FkoAsN7awySEiI4qJlHZklXEegEmL9H9uuZ%2Fpb1aLO0LD%2FClwOMEex22jp1SPtufYjiQOTYYihwzYyzD%2B0YVfLJNNFIashjGkrodyopYBc5HkCO8VSkKoDK9QoOeZbpDiIbxqsRpJfjnQQ9Rjhoe9%2FeRkie2rHbYBRZtbyqLKKU3xc7ZTebYsXf2cT7D11s6XDFVdHaxzYfOWoDG52jkGL7%2Bq3pCiLg3LPLuaVVW9Ckmmevz5NAVeaR516uZhksVbbjVSxBSE42QUVdoS20zZTLNylSFxoL%2FY5OsRoNWe4Bd5RHZDVYgRX3li75upakOMEvutbCAlYbNdKCa4Y82UzG51B%2F1AqKGjdS%2Fom3wsdoIw7%2FN9j7FXfvh8KGZqm8xyb6su70u9SSPjtS5G%2FXksz0%2Fpt1nreF5%2FIxolsqruP36nxA0jCa9cDYBjqyAXPbY%2BrY%2FnNaxssvGhtSl3mIvwgu3Fs4T5bSJfm2a5ym4lpAG7gSF9EGgqveGXzIQqtzXR3fDG%2B3uYpDTOXc%2BKV8EMfymJY9r2DvTF7fNctra9WKMEHJLiu2yopbkgS2pxQntSUyyKf%2Bw%2FiaWTY%2FXuIuGcZUxmckL7iY%2B8Jeyu3dVWIC2hoMhaA5IPc9yjzTtmCZVb3pP0zGfsniqNkMbzo6vFW3%2FygLfizTlhNr528OmDI%3D&X-Amz-SignedHeaders=host&X-Amz-Signature=6644fe45872bdb20b50b4b65c7336d34ed8bff66a6308473927ff33ab1c900cb" width="50" height="50" style="border-radius:50%"/> | [xsam](https://hackerone.com/xsam) |
 
 ### December 2025
 
 | Profile | Hacker |
 |---------|--------|
-| <img src="https://profile-photos.hackerone-user-content.com/variants/x14ufg7k29bcx4nibrl66pqw55qs/07cd666fba81a5fa22acb6ca51c9388fb3fc6282d31bb7100e43ac54f865f93e" width="50" height="50" style="border-radius:50%"/> | [ghostn7](https://hackerone.com/ghostn7) |
-| <img src="https://profile-photos.hackerone-user-content.com/variants/jyF31fJppgzmNHbDpRMe23Ru/2115537ecc06666dae3f3c47b8810d596dc1f01bc798a7de7f66d30a33f0d354" width="50" height="50" style="border-radius:50%"/> | [d0xing](https://hackerone.com/d0xing) |
+| <img src="https://hackerone.com/rails/active_storage/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6MTI2MDUwMzAsInB1ciI6ImJsb2JfaWQifX0=--02659f2247b2b6ecca256540b8a4f7bbb15d7f60/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJqcGciLCJncmF2aXR5IjoiQ2VudGVyIiwicmVzaXplIjoiNjJ4NjJeIiwiY3JvcCI6IjYyeDYyKzArMCJ9LCJwdXIiOiJ2YXJpYXRpb24ifX0=--14015ccf65168ecece7076f17efa3dd3a50297b0/Screenshot%202026-03-19%20195752.jpg" width="50" height="50" style="border-radius:50%"/> | [ghostn7](https://hackerone.com/ghostn7) |
+| <img src="https://profile-photos.hackerone-user-content.com/variants/jyF31fJppgzmNHbDpRMe23Ru/ef1e34f95f0c3fdc3fe18e34922cd12b7f8734e968715fcccbd618ace3db6320" width="50" height="50" style="border-radius:50%"/> | [d0xing](https://hackerone.com/d0xing) |
 
 ### October 2025
 
 | Profile | Hacker |
 |---------|--------|
 | <img src="/assets/avatars/default-14ffa99f59cd01423c64904352cc130ffcb6a802eadfd11777a54485749e60f2.png" width="50" height="50" style="border-radius:50%"/> | [lsxa](https://hackerone.com/lsxa) |
-| <img src="https://profile-photos.hackerone-user-content.com/variants/o9m7oh7icacf7g3pwc24rxnhhtwz/07cd666fba81a5fa22acb6ca51c9388fb3fc6282d31bb7100e43ac54f865f93e" width="50" height="50" style="border-radius:50%"/> | [erg0sum](https://hackerone.com/erg0sum) |
-| <img src="https://profile-photos.hackerone-user-content.com/variants/53fav7v4hrnypmbw2kvar239nubu/07cd666fba81a5fa22acb6ca51c9388fb3fc6282d31bb7100e43ac54f865f93e" width="50" height="50" style="border-radius:50%"/> | [dia2diab](https://hackerone.com/dia2diab) |
+| <img src="https://hackerone.com/rails/active_storage/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6NjkxOTQ0NCwicHVyIjoiYmxvYl9pZCJ9fQ==--f4614aaf68e2249a9f390cf5d6477a6c90ce5cc6/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJqcGciLCJncmF2aXR5IjoiQ2VudGVyIiwicmVzaXplIjoiNjJ4NjJeIiwiY3JvcCI6IjYyeDYyKzArMCJ9LCJwdXIiOiJ2YXJpYXRpb24ifX0=--14015ccf65168ecece7076f17efa3dd3a50297b0/epic_smiley.jpg" width="50" height="50" style="border-radius:50%"/> | [erg0sum](https://hackerone.com/erg0sum) |
+| <img src="https://profile-photos.hackerone-user-content.com/variants/53fav7v4hrnypmbw2kvar239nubu/0310d38ec7d2e5369a68b98d485ef968a8332e5fbe896c6e25a8bb74657aa775" width="50" height="50" style="border-radius:50%"/> | [dia2diab](https://hackerone.com/dia2diab) |
 | <img src="/assets/avatars/default-14ffa99f59cd01423c64904352cc130ffcb6a802eadfd11777a54485749e60f2.png" width="50" height="50" style="border-radius:50%"/> | [modc](https://hackerone.com/modc) |
 
 
